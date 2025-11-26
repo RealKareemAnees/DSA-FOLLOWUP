@@ -20,5 +20,5 @@
 *.war
 *.class
 
-./.idea/
-./.vscode/
+.idea/
+.vscode/
