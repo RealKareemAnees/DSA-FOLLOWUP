@@ -1,0 +1,24 @@
+# Exclude all executable files (common extensions)
+*.exe
+*.dll
+*.out
+*.app
+*.bin
+*.msi
+*.deb
+*.rpm
+*.run
+*.sh
+*.bat
+*.cmd
+*.com
+*.scr
+*.pif
+*.apk
+*.ipa
+*.jar
+*.war
+*.class
+
+./.idea/
+./.vscode/
